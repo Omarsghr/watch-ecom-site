@@ -11,7 +11,7 @@ export default function Page() {
             LUXE
           </h1>
           <p className="text-luxury-subtitle mb-xl animate-luxury-fade-in animate-delay-200" style={{ textTransform: 'none', fontSize: '1.125rem', maxWidth: '600px', margin: '0 auto 3rem' }}>
-            Discover the world's most exquisite timepieces. Each watch tells a story of precision, craftsmanship, and timeless sophistication.
+            Discover the world&apos;s most exquisite timepieces. Each watch tells a story of precision, craftsmanship, and timeless sophistication.
           </p>
           <div className="flex gap-md justify-center animate-luxury-fade-in animate-delay-300">
             <button className="btn-luxury-primary">Explore Collection</button>
@@ -27,7 +27,7 @@ export default function Page() {
             <p className="text-luxury-subtitle mb-md">Featured Collection</p>
             <h2>Masterpieces of Horology</h2>
             <p className="text-luxury-subtitle" style={{ textTransform: 'none', fontSize: '1rem', opacity: 0.7, maxWidth: '700px', margin: '1rem auto 0' }}>
-              Handpicked selections from the world's most prestigious watchmakers
+              Handpicked selections from the world&apos;s most prestigious watchmakers
             </p>
           </div>
 
