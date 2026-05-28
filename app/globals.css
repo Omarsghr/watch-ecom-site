@@ -1,0 +1,189 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #000000;
+  color: #ffffff;
+  font-family:
+    -apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue", sans-serif;
+  font-weight: 300;
+  line-height: 1.6;
+}
+
+/* Luxury Typography - Apple-inspired */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-weight: 300;
+  letter-spacing: -0.02em;
+}
+
+/* Smooth Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #000000;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #3f3f46;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #52525b;
+}
+
+/* Button Touch Target - Thumb Zone Optimization */
+button {
+  min-height: 48px; /* 48px for touch-friendly targets */
+  min-width: 48px;
+}
+
+/* Smooth Focus States for Accessibility */
+button:focus-visible,
+a:focus-visible {
+  outline: 2px solid #fbbf24;
+  outline-offset: 2px;
+}
+
+/* Dark Mode Gradient Support */
+.bg-gradient-to-br {
+  background-image: linear-gradient(to bottom right, var(--tw-gradient-stops));
+}
+
+.bg-gradient-to-r {
+  background-image: linear-gradient(to right, var(--tw-gradient-stops));
+}
+
+.bg-gradient-to-t {
+  background-image: linear-gradient(to top, var(--tw-gradient-stops));
+}
+
+/* Smooth Transitions */
+* {
+  @apply transition-colors duration-300;
+}
+
+/* Line Clamp Utility */
+.line-clamp-3 {
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+/* RTL Support */
+[dir="rtl"] button {
+  font-family:
+    "Segoe UI",
+    "Helvetica Neue",
+    -apple-system,
+    BlinkMacSystemFont,
+    sans-serif;
+}
+
+/* Luxury Card Shadow */
+.shadow-luxury {
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.6);
+}
+
+/* Backdrop Blur Support */
+.backdrop-blur-sm {
+  backdrop-filter: blur(4px);
+}
+
+/* Animation Utilities */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes slideInLeft {
+  from {
+    opacity: 0;
+    transform: translateX(-20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+.animate-fade-in-up {
+  animation: fadeInUp 0.6s ease-out;
+}
+
+.animate-slide-in-left {
+  animation: slideInLeft 0.6s ease-out;
+}
+
+/* Luxury Font Sizing - Hierarchy */
+.text-5xl {
+  font-size: 3rem;
+  line-height: 1;
+  letter-spacing: -0.02em;
+}
+
+.text-7xl {
+  font-size: 4.5rem;
+  line-height: 1;
+  letter-spacing: -0.02em;
+}
+
+/* Hover Effects for Links */
+a {
+  @apply transition-all duration-300;
+}
+
+a:hover {
+  @apply text-amber-400;
+}
+
+/* Form Elements */
+input,
+textarea {
+  @apply bg-zinc-900 border border-zinc-800 rounded-lg px-4 py-3 text-white focus:border-amber-500 focus:outline-none transition-colors duration-300;
+}
+
+/* Placeholder Styling */
+input::placeholder,
+textarea::placeholder {
+  @apply text-zinc-600;
+}
+
+/* Selection Styling */
+::selection {
+  @apply bg-amber-500 text-black;
+}
+
+::-moz-selection {
+  @apply bg-amber-500 text-black;
+}
+
+/* Prevent FOUC (Flash of Unstyled Content) */
+html {
+  opacity: 1;
+}

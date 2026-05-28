@@ -1,0 +1,707 @@
+/* ============================================
+   LUXE WATCH STORE - LUXURY DESIGN SYSTEM
+   Based on premium watch boutique design principles
+   ============================================ */
+
+/* ============================================
+   1. LUXURY COLOR PALETTE
+   Inspired by Elogail & Premium Watch Brands
+   ============================================ */
+:root {
+  /* Primary Luxury Colors */
+  --luxury-black: #1a1a1a;
+  --luxury-gold: #d4af37;
+  --luxury-white: #ffffff;
+  
+  /* Extended Palette */
+  --luxury-gold-light: #e8c968;
+  --luxury-gold-dark: #b8941f;
+  --luxury-charcoal: #2a2a2a;
+  --luxury-silver: #c0c0c0;
+  --luxury-platinum: #e5e4e2;
+  
+  /* Semantic Colors */
+  --luxury-accent: var(--luxury-gold);
+  --luxury-bg-primary: var(--luxury-black);
+  --luxury-bg-secondary: var(--luxury-charcoal);
+  --luxury-text-primary: var(--luxury-white);
+  --luxury-text-secondary: var(--luxury-platinum);
+  --luxury-border: rgba(212, 175, 55, 0.2);
+  
+  /* Spacing Scale - Generous for Luxury Feel */
+  --space-xs: 0.5rem;    /* 8px */
+  --space-sm: 1rem;      /* 16px */
+  --space-md: 1.5rem;    /* 24px */
+  --space-lg: 2.5rem;    /* 40px */
+  --space-xl: 4rem;      /* 64px */
+  --space-2xl: 6rem;     /* 96px */
+  --space-3xl: 8rem;     /* 128px */
+  
+  /* Typography Scale */
+  --font-size-xs: 0.75rem;    /* 12px */
+  --font-size-sm: 0.875rem;   /* 14px */
+  --font-size-base: 1rem;     /* 16px */
+  --font-size-lg: 1.125rem;   /* 18px */
+  --font-size-xl: 1.25rem;    /* 20px */
+  --font-size-2xl: 1.5rem;    /* 24px */
+  --font-size-3xl: 2rem;      /* 32px */
+  --font-size-4xl: 2.5rem;    /* 40px */
+  --font-size-5xl: 3rem;      /* 48px */
+  --font-size-6xl: 4rem;      /* 64px */
+  
+  /* Luxury Shadows - Depth & Elevation */
+  --shadow-subtle: 0 2px 8px rgba(0, 0, 0, 0.1);
+  --shadow-soft: 0 4px 16px rgba(0, 0, 0, 0.15);
+  --shadow-medium: 0 8px 24px rgba(0, 0, 0, 0.2);
+  --shadow-luxury: 0 12px 40px rgba(0, 0, 0, 0.3);
+  --shadow-dramatic: 0 20px 60px rgba(0, 0, 0, 0.4);
+  --shadow-gold-glow: 0 0 30px rgba(212, 175, 55, 0.3);
+  --shadow-gold-hover: 0 0 40px rgba(212, 175, 55, 0.5);
+  
+  /* Transitions - Smooth & Refined */
+  --transition-fast: 150ms cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-base: 300ms cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-slow: 500ms cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-luxury: 600ms cubic-bezier(0.16, 1, 0.3, 1);
+  
+  /* Border Radius */
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --radius-xl: 16px;
+  --radius-full: 9999px;
+}
+
+/* ============================================
+   2. LUXURY TYPOGRAPHY SYSTEM
+   High-Contrast Serif + Sans-Serif Pairing
+   ============================================ */
+
+/* Import Premium Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap');
+
+body {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  font-size: var(--font-size-base);
+  line-height: 1.7;
+  letter-spacing: 0.01em;
+  font-weight: 400;
+  color: var(--luxury-text-primary);
+  background-color: var(--luxury-bg-primary);
+}
+
+/* Heading Hierarchy - Playfair Display for Luxury */
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-weight: 500;
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+  color: var(--luxury-white);
+  margin-bottom: var(--space-md);
+}
+
+h1 {
+  font-size: clamp(2.5rem, 5vw, var(--font-size-6xl));
+  font-weight: 600;
+  letter-spacing: -0.03em;
+}
+
+h2 {
+  font-size: clamp(2rem, 4vw, var(--font-size-5xl));
+  font-weight: 600;
+}
+
+h3 {
+  font-size: clamp(1.5rem, 3vw, var(--font-size-3xl));
+  font-weight: 500;
+}
+
+h4 {
+  font-size: var(--font-size-2xl);
+  font-weight: 500;
+}
+
+h5 {
+  font-size: var(--font-size-xl);
+  font-weight: 500;
+}
+
+h6 {
+  font-size: var(--font-size-lg);
+  font-weight: 500;
+}
+
+/* Body Text Optimization */
+p {
+  margin-bottom: var(--space-md);
+  max-width: 65ch; /* Optimal reading width */
+  line-height: 1.7;
+}
+
+/* Luxury Accent Text */
+.text-luxury-accent {
+  color: var(--luxury-gold);
+  font-weight: 500;
+}
+
+.text-luxury-subtitle {
+  font-size: var(--font-size-lg);
+  color: var(--luxury-text-secondary);
+  font-weight: 300;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+/* Product Title Styling */
+.product-title {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(1.25rem, 2vw, var(--font-size-2xl));
+  font-weight: 600;
+  line-height: 1.3;
+  color: var(--luxury-white);
+  margin-bottom: var(--space-sm);
+}
+
+.product-price {
+  font-family: 'Inter', sans-serif;
+  font-size: var(--font-size-xl);
+  font-weight: 600;
+  color: var(--luxury-gold);
+  letter-spacing: 0.02em;
+}
+
+/* ============================================
+   3. LUXURY SPACING & LAYOUT
+   Generous White Space for Premium Feel
+   ============================================ */
+
+.luxury-container {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 var(--space-lg);
+}
+
+.luxury-section {
+  padding: var(--space-3xl) 0;
+}
+
+.luxury-section-sm {
+  padding: var(--space-2xl) 0;
+}
+
+.luxury-grid {
+  display: grid;
+  gap: var(--space-xl);
+}
+
+.luxury-grid-2 {
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+}
+
+.luxury-grid-3 {
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+}
+
+.luxury-grid-4 {
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+}
+
+/* Generous Padding for Cards */
+.luxury-card-padding {
+  padding: var(--space-xl);
+}
+
+/* ============================================
+   4. LUXURY CARD COMPONENTS
+   Premium Product Cards with Depth
+   ============================================ */
+
+.luxury-card {
+  background: linear-gradient(135deg, var(--luxury-charcoal) 0%, var(--luxury-black) 100%);
+  border: 1px solid var(--luxury-border);
+  border-radius: var(--radius-lg);
+  padding: var(--space-xl);
+  transition: all var(--transition-luxury);
+  position: relative;
+  overflow: hidden;
+}
+
+.luxury-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, var(--luxury-gold), transparent);
+  opacity: 0;
+  transition: opacity var(--transition-base);
+}
+
+.luxury-card:hover {
+  transform: translateY(-8px);
+  box-shadow: var(--shadow-luxury), var(--shadow-gold-glow);
+  border-color: var(--luxury-gold);
+}
+
+.luxury-card:hover::before {
+  opacity: 1;
+}
+
+/* Product Card Specific */
+.product-card {
+  background: var(--luxury-charcoal);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  transition: all var(--transition-luxury);
+  cursor: pointer;
+}
+
+.product-card:hover {
+  transform: translateY(-12px) scale(1.02);
+  box-shadow: var(--shadow-dramatic), var(--shadow-gold-glow);
+  border-color: var(--luxury-gold);
+}
+
+.product-card-image {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  overflow: hidden;
+  background: linear-gradient(135deg, #2a2a2a 0%, #1a1a1a 100%);
+}
+
+.product-card-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform var(--transition-slow);
+}
+
+.product-card:hover .product-card-image img {
+  transform: scale(1.1);
+}
+
+.product-card-content {
+  padding: var(--space-lg);
+}
+
+/* ============================================
+   5. LUXURY BUTTONS & INTERACTIONS
+   Premium Call-to-Actions
+   ============================================ */
+
+.btn-luxury {
+  font-family: 'Inter', sans-serif;
+  font-size: var(--font-size-base);
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  padding: 1rem 2.5rem;
+  border: 2px solid var(--luxury-gold);
+  background: transparent;
+  color: var(--luxury-gold);
+  border-radius: var(--radius-md);
+  cursor: pointer;
+  transition: all var(--transition-base);
+  position: relative;
+  overflow: hidden;
+  z-index: 1;
+}
+
+.btn-luxury::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: var(--luxury-gold);
+  transition: left var(--transition-luxury);
+  z-index: -1;
+}
+
+.btn-luxury:hover {
+  color: var(--luxury-black);
+  box-shadow: var(--shadow-gold-hover);
+  transform: translateY(-2px);
+}
+
+.btn-luxury:hover::before {
+  left: 0;
+}
+
+.btn-luxury-primary {
+  background: var(--luxury-gold);
+  color: var(--luxury-black);
+  border-color: var(--luxury-gold);
+}
+
+.btn-luxury-primary:hover {
+  background: var(--luxury-gold-light);
+  border-color: var(--luxury-gold-light);
+  box-shadow: var(--shadow-gold-hover);
+}
+
+.btn-luxury-ghost {
+  background: transparent;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  color: var(--luxury-white);
+}
+
+.btn-luxury-ghost:hover {
+  border-color: var(--luxury-gold);
+  color: var(--luxury-gold);
+  background: rgba(212, 175, 55, 0.05);
+}
+
+/* ============================================
+   6. LUXURY ANIMATIONS & EFFECTS
+   Smooth, Refined Interactions
+   ============================================ */
+
+/* Fade In Up Animation */
+@keyframes luxuryFadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-luxury-fade-in {
+  animation: luxuryFadeInUp 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+/* Stagger Animation Delays */
+.animate-delay-100 { animation-delay: 100ms; }
+.animate-delay-200 { animation-delay: 200ms; }
+.animate-delay-300 { animation-delay: 300ms; }
+.animate-delay-400 { animation-delay: 400ms; }
+
+/* Gold Shimmer Effect */
+@keyframes goldShimmer {
+  0% {
+    background-position: -1000px 0;
+  }
+  100% {
+    background-position: 1000px 0;
+  }
+}
+
+.luxury-shimmer {
+  background: linear-gradient(
+    90deg,
+    var(--luxury-gold) 0%,
+    var(--luxury-gold-light) 50%,
+    var(--luxury-gold) 100%
+  );
+  background-size: 1000px 100%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: goldShimmer 3s linear infinite;
+}
+
+/* Parallax Hover Effect */
+.luxury-parallax {
+  transition: transform var(--transition-base);
+}
+
+.luxury-parallax:hover {
+  transform: perspective(1000px) rotateX(2deg) rotateY(-2deg) scale(1.02);
+}
+
+/* Backdrop Blur for Overlays */
+.luxury-backdrop {
+  backdrop-filter: blur(20px) saturate(180%);
+  background: rgba(26, 26, 26, 0.8);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+/* ============================================
+   7. LUXURY SHADOWS & DEPTH
+   Multi-Layer Shadow System
+   ============================================ */
+
+.shadow-luxury-sm {
+  box-shadow: var(--shadow-subtle);
+}
+
+.shadow-luxury-md {
+  box-shadow: var(--shadow-soft);
+}
+
+.shadow-luxury-lg {
+  box-shadow: var(--shadow-medium);
+}
+
+.shadow-luxury-xl {
+  box-shadow: var(--shadow-luxury);
+}
+
+.shadow-luxury-2xl {
+  box-shadow: var(--shadow-dramatic);
+}
+
+.shadow-gold-glow {
+  box-shadow: var(--shadow-gold-glow);
+}
+
+.shadow-gold-glow-hover:hover {
+  box-shadow: var(--shadow-gold-hover);
+}
+
+/* Layered Shadow for Premium Feel */
+.shadow-luxury-layered {
+  box-shadow: 
+    0 2px 4px rgba(0, 0, 0, 0.1),
+    0 8px 16px rgba(0, 0, 0, 0.15),
+    0 16px 32px rgba(0, 0, 0, 0.2),
+    0 0 40px rgba(212, 175, 55, 0.1);
+}
+
+/* ============================================
+   8. LUXURY BORDERS & DIVIDERS
+   Elegant Separators
+   ============================================ */
+
+.luxury-border {
+  border: 1px solid var(--luxury-border);
+}
+
+.luxury-border-top {
+  border-top: 1px solid var(--luxury-border);
+}
+
+.luxury-border-bottom {
+  border-bottom: 1px solid var(--luxury-border);
+}
+
+.luxury-divider {
+  height: 1px;
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    var(--luxury-gold) 50%,
+    transparent 100%
+  );
+  margin: var(--space-xl) 0;
+}
+
+.luxury-divider-vertical {
+  width: 1px;
+  background: linear-gradient(
+    180deg,
+    transparent 0%,
+    var(--luxury-gold) 50%,
+    transparent 100%
+  );
+}
+
+/* ============================================
+   9. LUXURY NAVIGATION
+   Premium Header & Menu Styles
+   ============================================ */
+
+.luxury-nav {
+  background: rgba(26, 26, 26, 0.95);
+  backdrop-filter: blur(20px);
+  border-bottom: 1px solid rgba(212, 175, 55, 0.1);
+  padding: var(--space-md) 0;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  transition: all var(--transition-base);
+}
+
+.luxury-nav.scrolled {
+  box-shadow: var(--shadow-luxury);
+  border-bottom-color: var(--luxury-gold);
+}
+
+.luxury-nav-link {
+  font-family: 'Inter', sans-serif;
+  font-size: var(--font-size-sm);
+  font-weight: 500;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--luxury-text-secondary);
+  text-decoration: none;
+  padding: var(--space-sm) var(--space-md);
+  transition: all var(--transition-base);
+  position: relative;
+}
+
+.luxury-nav-link::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  width: 0;
+  height: 2px;
+  background: var(--luxury-gold);
+  transition: all var(--transition-base);
+  transform: translateX(-50%);
+}
+
+.luxury-nav-link:hover {
+  color: var(--luxury-gold);
+}
+
+.luxury-nav-link:hover::after {
+  width: 80%;
+}
+
+/* ============================================
+   10. LUXURY FORMS & INPUTS
+   Premium Form Elements
+   ============================================ */
+
+.luxury-input {
+  font-family: 'Inter', sans-serif;
+  font-size: var(--font-size-base);
+  padding: 1rem 1.5rem;
+  background: rgba(42, 42, 42, 0.5);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: var(--radius-md);
+  color: var(--luxury-white);
+  transition: all var(--transition-base);
+  width: 100%;
+}
+
+.luxury-input:focus {
+  outline: none;
+  border-color: var(--luxury-gold);
+  background: rgba(42, 42, 42, 0.8);
+  box-shadow: 0 0 0 3px rgba(212, 175, 55, 0.1);
+}
+
+.luxury-input::placeholder {
+  color: rgba(255, 255, 255, 0.3);
+  font-weight: 300;
+}
+
+/* ============================================
+   11. LUXURY HERO SECTION
+   Premium Landing Section
+   ============================================ */
+
+.luxury-hero {
+  min-height: 90vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+  background: radial-gradient(ellipse at center, #2a2a2a 0%, #1a1a1a 100%);
+}
+
+.luxury-hero::before {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 800px;
+  height: 800px;
+  background: radial-gradient(circle, rgba(212, 175, 55, 0.1) 0%, transparent 70%);
+  transform: translate(-50%, -50%);
+  animation: pulse 4s ease-in-out infinite;
+}
+
+@keyframes pulse {
+  0%, 100% {
+    transform: translate(-50%, -50%) scale(1);
+    opacity: 0.5;
+  }
+  50% {
+    transform: translate(-50%, -50%) scale(1.1);
+    opacity: 0.8;
+  }
+}
+
+.luxury-hero-content {
+  position: relative;
+  z-index: 1;
+  max-width: 900px;
+  padding: 0 var(--space-lg);
+}
+
+/* ============================================
+   12. RESPONSIVE DESIGN
+   Mobile-First Luxury Experience
+   ============================================ */
+
+@media (max-width: 768px) {
+  :root {
+    --space-xl: 2.5rem;
+    --space-2xl: 4rem;
+    --space-3xl: 5rem;
+  }
+  
+  .luxury-container {
+    padding: 0 var(--space-md);
+  }
+  
+  .luxury-card {
+    padding: var(--space-lg);
+  }
+  
+  .product-card-content {
+    padding: var(--space-md);
+  }
+  
+  .btn-luxury {
+    padding: 0.875rem 2rem;
+    font-size: var(--font-size-sm);
+  }
+  
+  .luxury-grid-2,
+  .luxury-grid-3,
+  .luxury-grid-4 {
+    grid-template-columns: 1fr;
+    gap: var(--space-lg);
+  }
+}
+
+/* ============================================
+   13. UTILITY CLASSES
+   Quick Luxury Styling
+   ============================================ */
+
+.text-center { text-align: center; }
+.text-left { text-align: left; }
+.text-right { text-align: right; }
+
+.flex { display: flex; }
+.flex-col { flex-direction: column; }
+.items-center { align-items: center; }
+.justify-center { justify-content: center; }
+.justify-between { justify-content: space-between; }
+.gap-sm { gap: var(--space-sm); }
+.gap-md { gap: var(--space-md); }
+.gap-lg { gap: var(--space-lg); }
+.gap-xl { gap: var(--space-xl); }
+
+.mb-sm { margin-bottom: var(--space-sm); }
+.mb-md { margin-bottom: var(--space-md); }
+.mb-lg { margin-bottom: var(--space-lg); }
+.mb-xl { margin-bottom: var(--space-xl); }
+
+.mt-sm { margin-top: var(--space-sm); }
+.mt-md { margin-top: var(--space-md); }
+.mt-lg { margin-top: var(--space-lg); }
+.mt-xl { margin-top: var(--space-xl); }
+
+.opacity-50 { opacity: 0.5; }
+.opacity-70 { opacity: 0.7; }
+.opacity-90 { opacity: 0.9; }
+
+/* ============================================
+   END OF LUXURY DESIGN SYSTEM
+   ============================================ */
